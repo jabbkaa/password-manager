@@ -1,10 +1,10 @@
-# Виртуальное окружение
+
 venv/
 .env/
 .venv/
 env/
 
-# Кэш Python
+
 __pycache__/
 *.pyc
 *.pyo
@@ -15,12 +15,9 @@ __pycache__/
 .idea/
 *.swp
 *.swo
-
-# Временные файлы
 *.tmp
 *.temp
 *.log
 
-# Конфиги с паролями (на будущее)
 config.py
 .env.local
